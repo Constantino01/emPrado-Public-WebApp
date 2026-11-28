@@ -27,7 +27,7 @@ export default function Footer() {
                   Música
                 </span>
                 <span className="block text-[9px] md:text-[10px] font-sans font-medium tracking-[0.3em] uppercase mt-2 text-slate-400 group-hover:text-green-400 transition-colors">
-                  Vila de Prado
+                  Vila do Prado
                 </span>
               </div>
             </Link>
