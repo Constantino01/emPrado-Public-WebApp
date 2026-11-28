@@ -54,7 +54,7 @@ export default function Footer() {
         {/* BOTTOM SECTION: Copyright */}
         <div className="mt-20 pt-8 border-t border-slate-800/50 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <p className="text-[10px] font-medium tracking-widest text-slate-500 uppercase">
-            © {currentYear} Escola de Música da Vila de Prado.
+            © {currentYear} Escola de Música da Vila do Prado.
           </p>
           <p className="text-[10px] font-medium tracking-widest text-slate-600 uppercase">
             Todos os direitos reservados.

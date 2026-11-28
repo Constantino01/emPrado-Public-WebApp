@@ -161,7 +161,7 @@ const COURSE_FAMILIES = [
     id: 'sopros-foles',
     category: 'Sopros & Foles',
     description:
-      'Controlo respiratório, projeção sonora e articulação — unindo instrumentos de orquestra e banda aos foles da tradição popular.',
+      'Controlo respiratório, projeção sonora e articulação, unindo instrumentos de orquestra e banda aos foles da tradição popular.',
     courses: [
       {
         id: 'flauta-transversal',
@@ -316,7 +316,7 @@ const COURSE_REGIMES = [
     subtitle: 'Sem graus nem limite de anos',
     badge: 'Aprendizagem Flexível',
     description:
-      'Pensados para quem quer aprender música ao seu ritmo, sem a pressão de exames ou limites de frequência. Mantém o rigor técnico — leitura, escalas, acordes e cifras — aplicado ao repertório popular, tradicional e moderno de agrado do aluno.',
+      'Pensados para quem quer aprender música ao seu ritmo, sem a pressão de exames ou limites de frequência. Mantém o rigor técnico, leitura, escalas, acordes e cifras aplicados ao repertório popular, tradicional e moderno de agrado do aluno.',
     highlights: [
       'Sem graus obrigatórios nem limite de frequência',
       'Forte oferta em instrumentos tradicionais portugueses',
@@ -439,7 +439,7 @@ export default function CoursesPage() {
 
             <p className="text-lg md:text-xl text-slate-600 font-light leading-relaxed">
               Na Escola de Música da Vila de Prado podes seguir um percurso curricular certificado por graus
-              ou explorar a música num curso livre ao teu próprio ritmo — desde os 3 anos até à idade adulta.
+              ou explorar a música num curso livre ao teu próprio ritmo, desde os 3 anos até à idade adulta.
             </p>
           </div>
 
