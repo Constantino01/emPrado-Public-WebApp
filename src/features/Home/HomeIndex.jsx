@@ -3,8 +3,9 @@ import TrustBanner from './components/TrustBanner';
 import AboutSection from './components/AboutSection';
 import CoursesIndex from '../Courses/CoursesIndex';
 import MediaIndex from '../Media/MediaIndex';
-import ContactSection from './components/ContactSection'; // 1. Importar
+import ContactSection from './components/ContactSection'; 
 import PartnersSection from './components/PartnersSection';
+import SponsorsSection from './components/SponsorsSection';
 
 export default function HomeIndex() {
   return (
@@ -33,9 +34,13 @@ export default function HomeIndex() {
         <ContactSection />
       </div>
 
-      <div id="contactos">
+      <div id="parceiros">
         <PartnersSection />
       </div>
+
+      <div id="apoiadores">
+        <SponsorsSection />
+      </div>*/
       
 
     </div>

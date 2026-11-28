@@ -1,13 +1,12 @@
-import { Landmark, Building2, School, GraduationCap, Library, Music2, Users, Handshake } from 'lucide-react';
+import { Landmark, Building2, Music2, Users } from 'lucide-react';
 
 export default function PartnersSection() {
-  // Added 'bgImage' placeholder. Replace with actual image paths.
+  // Replace bgImage paths with your actual partner images
   const partners = [
-    { name: 'Ministério da Educação', icon: Landmark, bgImage: '/images/Sponsors/a.png' },
-    { name: 'Lidl', icon: Building2, bgImage: 'images/Sponsors/b.png' },
-    { name: 'Município de Amares', icon: Building2, bgImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&q=80' },
-    { name: 'Agrupamento Moure', icon: School, bgImage: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80' },
-    // Fill the rest with appropriate URLs...b.pn
+    { name: 'Junta de Freguesia da Vila de Prado', icon: Building2, bgImage: '/images/Partners/JuntaFreguesiaVilaDoPrado.jpg' },
+    { name: 'Companhia de Dança BragaDança', icon: Music2, bgImage: '/images/Partners/BragaDanca.jpg' },
+    { name: 'Associação de Pais de Moure e Ribeira da Neiva', icon: Users, bgImage: '/images/Partners/eTwining.jpg' },
+    { name: 'Câmara Municipal de Vila Verde', icon: Landmark, bgImage: '/images/Partners/JuntaDeFreguesia.jpg' },
   ];
 
   return (
@@ -17,7 +16,7 @@ export default function PartnersSection() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-[10px] font-bold tracking-[0.3em] uppercase text-green-900 mb-4 flex items-center justify-center gap-3">
             <span className="w-8 h-[1px] bg-green-900"></span>
-            Apoios e Parcerias
+            Parcerias
             <span className="w-8 h-[1px] bg-green-900"></span>
           </h2>
           <h3 className="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight">
@@ -32,28 +31,27 @@ export default function PartnersSection() {
           {partners.map((partner, index) => {
             const Icon = partner.icon;
             return (
-              <div 
-                key={index} 
-                // Removed bg-white. Added relative positioning and overflow-hidden for the image layer
+              <div
+                key={index}
                 className="relative group flex flex-col items-center justify-center p-8 rounded-xl border border-slate-100 shadow-sm opacity-70 grayscale hover:grayscale-0 hover:opacity-100 hover:shadow-lg hover:border-green-100 transition-all duration-500 cursor-default overflow-hidden"
               >
                 {/* Background Image Layer */}
-                <div 
+                <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                  style={{ backgroundImage: `url(${partner.bgImage})` }}
+                  style={{ backgroundImage: `url("${partner.bgImage}")` }}
                 />
-                
-                {/* Overlay Layer: Essential for readability. Using a white tint to keep current text colors visible */}
+
+                {/* Overlay Layer for readability */}
                 <div className="absolute inset-0 bg-white/85 group-hover:bg-white/70 transition-colors duration-500" />
 
-                {/* Content Layer (z-index ensures it stays above the image and overlay) */}
+                {/* Content Layer */}
                 <div className="relative z-10 flex flex-col items-center">
-                  <Icon 
-                    size={32} 
-                    className="text-slate-600 group-hover:text-green-900 mb-4 transition-colors duration-500 transform group-hover:scale-110" 
-                    strokeWidth={1.5} 
+                  <Icon
+                    size={32}
+                    className="text-slate-600 group-hover:text-green-900 mb-4 transition-colors duration-500 transform group-hover:scale-110"
+                    strokeWidth={1.5}
                   />
-                  
+
                   <span className="text-[10px] md:text-xs font-bold tracking-widest uppercase text-slate-600 group-hover:text-slate-900 text-center leading-tight transition-colors duration-500">
                     {partner.name}
                   </span>

@@ -40,7 +40,7 @@ export default function AboutSection() {
               </div>
               <div>
                 <p className="text-3xl font-serif text-green-900">Cursos Disponiveis</p>
-                <p className="text-xs font-bold uppercase tracking-wider text-slate-400 mt-2">10 Cursos (Descobre mais em Baixo!)</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-slate-400 mt-2">28 Cursos (Descobre mais em Baixo!)</p>
               </div>
             </div>
           </div>    
